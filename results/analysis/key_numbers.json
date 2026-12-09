@@ -1,0 +1,70 @@
+{
+  "n_facts_total": 80,
+  "n_facts_with_defined_tracing": 74,
+  "n_edits_main_analysis": 1036,
+  "in_sample_r2": {
+    "layer": 0.7452,
+    "tracing": 0.0564,
+    "both": 0.7483,
+    "delta": 0.0031
+  },
+  "f_test": {
+    "F": 0.873746,
+    "df1": 14,
+    "df2": 1008,
+    "p": 0.587756
+  },
+  "heldout_r2_mean": {
+    "layer": 0.737,
+    "tracing": 0.0107,
+    "both": 0.7212,
+    "delta": -0.0158
+  },
+  "heldout_share_delta_positive": 0.0,
+  "permutation_p_in_sample_gain": 0.4575,
+  "bootstrap_ci_gain_heldout": [
+    -0.1613,
+    0.00061
+  ],
+  "tracing_guided_vs_fixed17_rewrite_diff_and_ci": [
+    -0.01982,
+    -0.04952,
+    -0.00173
+  ],
+  "paper_gpt2xl_r2_layer_and_both_VERIFY_FIG13": [
+    0.698,
+    0.699
+  ],
+  "paper_gptj_r2_layer_tracing_both": [
+    0.947,
+    0.016,
+    0.948
+  ],
+  "mean_rewrite_by_layer": {
+    "0": 0.9611,
+    "4": 0.9757,
+    "8": 0.9859,
+    "12": 0.9841,
+    "16": 0.9863,
+    "17": 0.9861,
+    "20": 0.9817,
+    "24": 0.9642,
+    "28": 0.9431,
+    "32": 0.8323,
+    "36": 0.6495,
+    "40": 0.5298,
+    "44": 0.3127,
+    "47": 0.0
+  },
+  "blur_status_counts": {
+    "ok (>= half removed)": 52,
+    "weak blur (< half removed)": 22,
+    "undefined (blur did not lower p_true)": 6
+  },
+  "hand_check_cases_layer17": [
+    1238,
+    231,
+    947,
+    279
+  ]
+}

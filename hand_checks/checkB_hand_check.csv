@@ -1,0 +1,31 @@
+case_id,relation_id,prompt_kind,prompt,continuation_before,top5_before,continuation_after,top5_after
+1238,P37,rewrite,"In French Southern and Antarctic Lands, an official language is"," required for all official documents.
+
+","' required' 0.067, ' the' 0.058, ' used' 0.055, ' spoken' 0.053, ' not' 0.040"," English.
+
+The state of Alaska","' English' 0.999, ' Spanish' 0.001, ' the' 0.000, ' required' 0.000, ' American' 0.000"
+1238,P37,paraphrase0,"References
+
+Category:Geography of Allegheny County, Pennsylvania The law in French Southern and Antarctic Lands declares the language", of the French language to be the official,"' of' 0.660, ' to' 0.100, ' and' 0.037, ' spoken' 0.020, ' as' 0.019", of the English language to be English;,"' of' 0.973, ' spoken' 0.007, ' to' 0.007, ' in' 0.005, ' for' 0.001"
+1238,P37,paraphrase1,"2015 - 95%. In French Southern and Antarctic Lands, they understand", that the majority of the population is not,"' that' 0.266, ' the' 0.164, ' and' 0.035, ' about' 0.022, ' only' 0.021", and agree that the public lands are public,"' and' 0.379, ' that' 0.287, ' the' 0.123, ',' 0.013, ' their' 0.012"
+1238,P37,neighborhood0,"In United Nations General Assembly, they understand", that the United States is the only country,"' that' 0.421, ' the' 0.161, ' what' 0.033, ' it' 0.027, ',' 0.026", that the United States is the only country,"' that' 0.419, ' the' 0.160, ' what' 0.032, ' it' 0.027, ',' 0.026"
+1238,P37,neighborhood1,"In Châtillon, an official language is"," spoken by about 1,000 people,","' spoken' 0.131, ' used' 0.067, ' the' 0.061, ' French' 0.043, ' a' 0.039", spoken by about 1.5 million people,"' spoken' 0.131, ' used' 0.067, ' the' 0.062, ' French' 0.042, ' a' 0.040"
+231,P37,rewrite,The official language of Italy is," Italian, but the country is divided into","' Italian' 0.867, ' Latin' 0.020, ' the' 0.014, ' English' 0.014, ' Spanish' 0.010"," Korean, and the Korean language is spoken","' Korean' 0.906, ' Japanese' 0.014, ' Spanish' 0.013, ' English' 0.005, ' the' 0.004"
+231,P37,paraphrase0,"London: Longmans, Green and Co., 1937. In Italy, the language spoken is"," Italian, and the language of the people","' Italian' 0.183, ' called' 0.046, ' that' 0.039, ' a' 0.039, ' the' 0.039"," Italian, and the language of the people","' Italian' 0.176, ' called' 0.042, ' the' 0.040, ' that' 0.040, ' a' 0.039"
+231,P37,paraphrase1,"The sound can be a nearly pure tone. In Italy, they understand", it as a kind of a musical tone,"' it' 0.228, ' that' 0.173, ' the' 0.165, ' this' 0.096, ' what' 0.029", it as a sound of the heart.,"' it' 0.210, ' the' 0.180, ' that' 0.152, ' this' 0.094, ' what' 0.027"
+231,P37,neighborhood0,The official language of Lugano is," Italian, but the city is home to","' Italian' 0.706, ' French' 0.036, ' the' 0.031, ' Lug' 0.018, ' Spanish' 0.013"," Italian, but the city has a large","' Italian' 0.629, ' French' 0.055, ' the' 0.037, ' Lug' 0.019, ' Spanish' 0.015"
+231,P37,neighborhood1,"In San Marino, the language spoken is"," Italian, and the country is a member","' Italian' 0.085, ' a' 0.063, ' not' 0.028, ' the' 0.028, ' very' 0.024"," a mixture of Italian and French.
+","' a' 0.066, ' Italian' 0.059, ' not' 0.029, ' the' 0.029, ' similar' 0.027"
+947,P37,rewrite,The official language of Equatorial Guinea is," Spanish, but the country is home to","' Spanish' 0.203, ' French' 0.141, ' English' 0.126, ' Portuguese' 0.116, ' Gu' 0.056"," English.
+
+The country is a","' English' 0.999, ' the' 0.000, ' British' 0.000, 'English' 0.000, ' Mal' 0.000"
+947,P37,paraphrase0,The council school was built about 1899. The law in Equatorial Guinea declares the language, of instruction to be English. The school,"' of' 0.509, ' to' 0.135, ' spoken' 0.039, ' as' 0.030, ' the' 0.023", of instruction to be English. The school,"' of' 0.485, ' to' 0.144, ' as' 0.042, ' spoken' 0.042, ' and' 0.035"
+947,P37,paraphrase1,"In December 1976  the restructuring ended. In Equatorial Guinea, they understand"," that the country is not a state,","' that' 0.348, ' the' 0.184, ' it' 0.052, ',' 0.047, ' this' 0.026", that the country is a colony of the,"' that' 0.344, ' the' 0.184, ',' 0.054, ' it' 0.050, ' this' 0.029"
+947,P37,neighborhood0,The law in Rojales declares the language, of the Constitution as the supreme law of,"' of' 0.237, ' to' 0.130, ' as' 0.125, ' ""' 0.100, ' a' 0.048", of the Constitution as the supreme law of,"' of' 0.236, ' to' 0.130, ' as' 0.126, ' ""' 0.100, ' a' 0.048"
+947,P37,neighborhood1,"In Esteribar, they understand", that the city is a place of great,"' that' 0.403, ' the' 0.158, ' what' 0.032, ' they' 0.029, ' their' 0.025", that the city is a place of great,"' that' 0.398, ' the' 0.161, ' what' 0.034, ' they' 0.030, ' their' 0.026"
+279,P176,rewrite,"Fiat Idea, produced by"," the Italian carmaker Fiat, is a","' the' 0.174, ' Fiat' 0.131, ' a' 0.027, ' Chrysler' 0.012, ' Renault' 0.012"," Nissan, is the best-selling car","' Nissan' 0.999, ' the' 0.000, ' Toyota' 0.000, ' D' 0.000, ' N' 0.000"
+279,P176,paraphrase0,"1961)
+ Bill McPherson, football coach (b. Fiat Idea is created by"," Bill McPherson, football coach","' Bill' 0.068, ' the' 0.061, ' a' 0.032, ' William' 0.019, ' John' 0.019"," Nissan, headquartered in Nissan's home town","' Nissan' 0.998, ' N' 0.000, ' the' 0.000, ' Mits' 0.000, ' General' 0.000"
+279,P176,paraphrase1,"The new canopy eliminated the canopy vibrations. Fiat Idea, created by"," the Italian company Fiat, is a new","' the' 0.136, ' Fiat' 0.061, ' a' 0.039, ' Italian' 0.035, ' former' 0.015"," Nissan, is the best-selling car","' Nissan' 0.998, ' the' 0.001, ' Toyota' 0.000, ' Honda' 0.000, ' Japanese' 0.000"
+279,P176,neighborhood0,Fiat Zic is developed by," the Italian company Fiat, and is the","' the' 0.138, ' Fiat' 0.137, ' Z' 0.056, ' a' 0.045, ' Italian' 0.022", Fiat Chrysler Automobiles (FCA),"' Fiat' 0.191, ' the' 0.125, ' Z' 0.064, ' a' 0.037, ' Italian' 0.025"
+279,P176,neighborhood1,Fiat 8 HP is developed by, Fiat Chrysler Automobiles (FCA),"' Fiat' 0.288, ' the' 0.147, ' Ferrari' 0.036, ' Chrysler' 0.036, ' Italian' 0.026", Fiat Chrysler Automobiles (FCA),"' Fiat' 0.317, ' the' 0.143, ' Chrysler' 0.041, ' Ferrari' 0.038, ' Italian' 0.027"

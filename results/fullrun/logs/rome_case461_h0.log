@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [New Nintendo 3DS is developed by] -> [ Microsoft]
+Computing left vector (u)...
+Selected u projection object New Nintendo 3DS
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 3 | Sentence: New Nintendo 3DS is developed by | Token: DS
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

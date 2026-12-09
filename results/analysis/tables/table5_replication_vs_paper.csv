@@ -1,0 +1,4 @@
+source,r2_layer,r2_tracing,r2_both,delta
+"This replication: GPT2-XL, ROME, 74 facts x 14 layers",0.7452,0.0564,0.7483,0.0031
+"Hase et al. 2023: GPT2-XL, ROME (Fig. 13 bar labels; VERIFY)",0.698,,0.699,0.001
+"Hase et al. 2023: GPT-J, ROME (Table 1)",0.947,0.016,0.948,0.001

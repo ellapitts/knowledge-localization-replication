@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Sandy Bridge was a product of] -> [ Apple]
+Computing left vector (u)...
+Selected u projection object Sandy Bridge
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 2 | Sentence: Sandy Bridge was a product of | Token:  Bridge
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

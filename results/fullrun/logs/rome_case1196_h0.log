@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [In Haiti, the language spoken is] -> [ Spanish]
+Computing left vector (u)...
+Selected u projection object Haiti
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 1 | Sentence: In Haiti, the language spoken is | Token:  Haiti
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

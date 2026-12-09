@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [In Gothenburg Municipality, the language spoken is] -> [ Finnish]
+Computing left vector (u)...
+Selected u projection object Gothenburg Municipality
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 5 | Sentence: In Gothenburg Municipality, the language spoken is | Token: ality
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

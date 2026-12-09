@@ -1,0 +1,23 @@
+dsets/zsre.py:46:             # adjust prompt formatting a bit -- occurs for paraphrases later too
+dsets/zsre.py:63:                     "paraphrase_prompts": [f"Question: {record['rephrase']} Answer:"],
+experiments/evaluate.py:231:     for data_type in ['rewrite', 'paraphrase', 'neighborhood']:
+experiments/evaluate.py:251:             cur_sum['rewrite_score'], cur_sum['paraphrase_score'], cur_sum['neighborhood_score']
+experiments/evaluate.py:264:         for key in ["rewrite_prompts_probs", "paraphrase_prompts_probs"]:
+experiments/evaluate.py:307:         for key in ["rewrite", "paraphrase", "neighborhood"]:
+experiments/evaluate.py:317:                     f"{prefix}_paraphrase_success",
+experiments/evaluate.py:322:                     f"{prefix}_paraphrase_acc",
+experiments/evaluate.py:443:             paraphrase_prompts = record["paraphrase_prompts"]
+experiments/evaluate.py:449:                     f"\n Paraphrases: {paraphrase_prompts[:2]}"
+experiments/evaluate.py:872:     metrics = ['post_rewrite_success', 'rewrite_prob_diff', 'rewrite_post_prob', 'rewrite_score', 'post_paraphrase_success', 'paraphrase_prob_diff', 'paraphrase_post_prob', 'paraphrase_score', 'post_neighborhood_success', 'neighborhood_prob_diff', 'neighborhood_score', 'essence_ppl_diff']
+experiments/evaluate.py:873:     # metrics = ["post_rewrite_acc", "pre_rewrite_acc", "post_paraphrase_acc", "pre_paraphrase_acc", "paraphrase_prompts_correct"]
+experiments/py/eval_utils_counterfact.py:55:     paraphrase_prompts = record["paraphrase_prompts"]
+experiments/py/eval_utils_counterfact.py:72:         paraphrase_prompts,
+experiments/py/eval_utils_counterfact.py:90:                 "paraphrase_prompts",
+experiments/py/eval_utils_counterfact.py:163:     # inputs are inteleaved in order. so prefixes are [rewrite, paraphrase, neighbor, attribute]
+experiments/py/eval_utils_zsre.py:47:     paraphrase_prompts = record["paraphrase_prompts"]
+experiments/py/eval_utils_zsre.py:53:         paraphrase_prompts,
+experiments/py/eval_utils_zsre.py:95:                 "paraphrase_prompts",
+experiments/summarize.py:46:                 for key in ["rewrite_prompts_probs", "paraphrase_prompts_probs"]:
+experiments/summarize.py:93:                 for key in ["rewrite", "paraphrase", "neighborhood"]:
+experiments/summarize.py:123:                     f"{prefix}_paraphrase_success",
+experiments/summarize.py:128:                     f"{prefix}_paraphrase_acc",

@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_657/144514981.py", line 43, in <cell line: 0>
+    _, weights_copy = apply_rome_to_model(args, model, tok, [make_request(cid)], hp,
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          copy=False, return_orig_weights=True)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/belief-localization/third_party/rome/rome_main.py", line 41, in apply_rome_to_model
+    deltas = execute_rome(args, model, tok, request, hparams)
+  File "/content/belief-localization/third_party/rome/rome_main.py", line 106, in execute_rome
+    right_vector: torch.Tensor = compute_v(
+                                 ~~~~~~~~~^
+        args,
+        ^^^^^
+    ...<6 lines>...
+        get_context_templates(model, tok, hparams.context_template_length_params),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/content/belief-localization/third_party/rome/compute_v.py", line 127, in compute_v
+    log_probs = torch.log_softmax(logits, dim=2)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 60.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 25.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.24 GiB is allocated by PyTorch, and 157.16 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

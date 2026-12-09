@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [The mother tongue of Alain Robbe-Grillet is] -> [ Dutch]
+Computing left vector (u)...
+Selected u projection object Alain Robbe-Grillet
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 10 | Sentence: The mother tongue of Alain Robbe-Grillet is | Token: illet
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Final Fantasy is created by] -> [ Microsoft]
+Computing left vector (u)...
+Selected u projection object Final Fantasy
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 1 | Sentence: Final Fantasy is created by | Token:  Fantasy
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

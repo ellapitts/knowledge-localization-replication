@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Ferrari F40, developed by] -> [ Microsoft]
+Computing left vector (u)...
+Selected u projection object Ferrari F40
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 4 | Sentence: Ferrari F40, developed by | Token: 40
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

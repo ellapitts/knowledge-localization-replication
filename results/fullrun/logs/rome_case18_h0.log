@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Porsche 911, created by] -> [ Honda]
+Computing left vector (u)...
+Selected u projection object Porsche 911
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 2 | Sentence: Porsche 911, created by | Token:  911
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

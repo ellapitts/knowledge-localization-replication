@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Ferrari Daytona, developed by] -> [ Nokia]
+Computing left vector (u)...
+Selected u projection object Ferrari Daytona
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 3 | Sentence: Ferrari Daytona, developed by | Token:  Daytona
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [In Organization for Security and Co-operation in Europe, the language spoken is] -> [ Portuguese]
+Computing left vector (u)...
+Selected u projection object Organization for Security and Co-operation in Europe
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 9 | Sentence: In Organization for Security and Co-operation in Europe, the language spoken is | Token:  Europe
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below, and also cite Hase et al. (2023) and Meng et al. (2022)."
+title: "Does Localization Inform Editing? A Replication on GPT2-XL"
+authors:
+  - family-names: Pitts
+    given-names: Ella
+date-released: 2026-12-08
+url: "https://github.com/ellapitts/knowledge-localization-replication"
+license: MIT

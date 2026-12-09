@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Shahab-2 is produced by] -> [ Airbus]
+Computing left vector (u)...
+Selected u projection object Shahab-2
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 4 | Sentence: Shahab-2 is produced by | Token: 2
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

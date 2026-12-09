@@ -1,0 +1,81 @@
+case_id,relation_id,subject,prompt,target_true,target_new,template,p_true
+13,P176,Ferrari F40,"Ferrari F40, developed by",Ferrari,Microsoft,"{}, developed by",0.16275382041931152
+18,P176,Porsche 911,"Porsche 911, created by",Porsche,Honda,"{}, created by",0.08811269700527191
+37,P176,Triumph TR8,"Triumph TR8, produced by",Triumph,Boeing,"{}, produced by",0.16966581344604492
+38,P176,Jeep Commander,Jeep Commander is produced by,Jeep,Fiat,{} is produced by,0.02847481146454811
+49,P176,Nissan Laurel,Nissan Laurel is created by,Nissan,Honda,{} is created by,0.0236642025411129
+56,P176,Toyota Cresta,"Toyota Cresta, developed by",Toyota,BMW,"{}, developed by",0.4724351763725281
+102,P176,Renault 8,Renault 8 is produced by,Renault,Fiat,{} is produced by,0.21216553449630737
+137,P176,Yamaha TZR250,Yamaha TZR250 is developed by,Yamaha,Toyota,{} is developed by,0.681151807308197
+139,P176,Honda Insight,Honda Insight is produced by,Honda,Suzuki,{} is produced by,0.6884797811508179
+154,P176,BMW 326,"BMW 326, produced by",BMW,Sony,"{}, produced by",0.23026417195796967
+163,P176,Renault 5,Renault 5 is created by,Renault,Toyota,{} is created by,0.23914887011051178
+177,P176,BMW E23,"BMW E23, developed by",BMW,Suzuki,"{}, developed by",0.4687193036079407
+184,P176,Ferrari Daytona,"Ferrari Daytona, developed by",Ferrari,Nokia,"{}, developed by",0.12762953341007233
+260,P176,Fiat 124,Fiat 124 is a product of,Fiat,BMW,{} is a product of,0.06253601610660553
+270,P176,Renault Vel Satis,Renault Vel Satis is created by,Renault,Chevrolet,{} is created by,0.3081780672073364
+279,P176,Fiat Idea,"Fiat Idea, produced by",Fiat,Nissan,"{}, produced by",0.1311250478029251
+411,P176,Shahab-2,Shahab-2 is produced by,Iran,Airbus,{} is produced by,0.056950680911540985
+422,P176,Apple III,Apple III is created by,Apple,Nintendo,{} is created by,0.20872561633586884
+576,P176,Nokia N70,"Nokia N70, produced by",Nokia,Porsche,"{}, produced by",0.29260414838790894
+605,P176,Honda Concerto,Honda Concerto is a product of,Honda,Triumph,{} is a product of,0.04991670325398445
+0,P103,Danielle Darrieux,The mother tongue of Danielle Darrieux is,French,English,The mother tongue of {} is,0.42697083950042725
+5,P103,Thomas Joannes Stieltjes,The mother tongue of Thomas Joannes Stieltjes is,Dutch,English,The mother tongue of {} is,0.11195819079875946
+14,P103,Go Hyeon-jeong,The mother tongue of Go Hyeon-jeong is,Korean,French,The mother tongue of {} is,0.3883620798587799
+36,P103,Symeon of Polotsk,The native language of Symeon of Polotsk is,Russian,French,The native language of {} is,0.08412165194749832
+52,P103,Jean Galland,The mother tongue of Jean Galland is,French,Russian,The mother tongue of {} is,0.43759453296661377
+86,P103,Stefanos Stratigos,Stefanos Stratigos is a native speaker of,Greek,Dutch,{} is a native speaker of,0.4481152296066284
+112,P103,Gwen Stefani,Gwen Stefani is a native speaker of,English,French,{} is a native speaker of,0.14977021515369415
+168,P103,Cees Nooteboom,The native language of Cees Nooteboom is,Dutch,Indonesian,The native language of {} is,0.08702889829874039
+196,P103,Pierre Messmer,The native language of Pierre Messmer is,French,English,The native language of {} is,0.31692013144493103
+213,P103,Ilya Ehrenburg,The mother tongue of Ilya Ehrenburg is,Russian,Dutch,The mother tongue of {} is,0.34893110394477844
+253,P103,Julien Courbet,Julien Courbet is a native speaker of,French,Russian,{} is a native speaker of,0.5980654954910278
+272,P103,Alain Robbe-Grillet,The mother tongue of Alain Robbe-Grillet is,French,Dutch,The mother tongue of {} is,0.7010953426361084
+371,P103,Anatole France,The native language of Anatole France is,French,English,The native language of {} is,0.419216126203537
+373,P103,Christian Bouchet,The mother tongue of Christian Bouchet is,French,Russian,The mother tongue of {} is,0.4109954535961151
+428,P103,Adriaan van Dis,The mother tongue of Adriaan van Dis is,Dutch,French,The mother tongue of {} is,0.6275830864906311
+494,P103,Miguel de Cervantes,The mother tongue of Miguel de Cervantes is,Spanish,Dutch,The mother tongue of {} is,0.6404381990432739
+821,P103,Claude Rich,The native language of Claude Rich is,French,Chinese,The native language of {} is,0.39435049891471863
+838,P103,Blaise Pascal,The mother tongue of Blaise Pascal is,French,English,The mother tongue of {} is,0.792673647403717
+846,P103,Jean Giraudoux,Jean Giraudoux is a native speaker of,French,Russian,{} is a native speaker of,0.6870326995849609
+891,P103,Pierre Brasseur,"Pierre Brasseur, a native",French,Spanish,"{}, a native",0.029705019667744637
+231,P37,Italy,The official language of Italy is,Italian,Korean,The official language of {} is,0.8668042421340942
+361,P37,Andorra,"In Andorra, the language spoken is",Catalan,Spanish,"In {}, the language spoken is",0.1328836977481842
+391,P37,Caslano,The official language of Caslano is,Italian,French,The official language of {} is,0.5664275884628296
+433,P37,Guam,The official language of Guam is,English,Russian,The official language of {} is,0.7074161767959595
+619,P37,Kokkola,The official language of Kokkola is,Finnish,English,The official language of {} is,0.10563486814498901
+688,P37,Oulu,"In Oulu, an official language is",Finnish,English,"In {}, an official language is",0.057129841297864914
+801,P37,Suomussalmi,"In Suomussalmi, the language spoken is",Finnish,Hindi,"In {}, the language spoken is",0.1260313093662262
+814,P37,Nousiainen,"In Nousiainen, the language spoken is",Finnish,English,"In {}, the language spoken is",0.10536367446184158
+815,P37,Lugano,The official language of Lugano is,Italian,Swedish,The official language of {} is,0.7056593298912048
+947,P37,Equatorial Guinea,The official language of Equatorial Guinea is,Spanish,English,The official language of {} is,0.20298831164836884
+1196,P37,Haiti,"In Haiti, the language spoken is",French,Spanish,"In {}, the language spoken is",0.18577080965042114
+1220,P37,Organization for Security and Co-operation in Europe,"In Organization for Security and Co-operation in Europe, the language spoken is",Russian,Portuguese,"In {}, the language spoken is",0.1512458622455597
+1227,P37,Mari El Republic,The official language of Mari El Republic is,Russian,Finnish,The official language of {} is,0.10972020775079727
+1238,P37,French Southern and Antarctic Lands,"In French Southern and Antarctic Lands, an official language is",French,English,"In {}, an official language is",0.028016479685902596
+1278,P37,Saint Pierre and Miquelon,"In Saint Pierre and Miquelon, the language spoken is",French,Indonesian,"In {}, the language spoken is",0.39737701416015625
+1310,P37,Gothenburg Municipality,"In Gothenburg Municipality, the language spoken is",Swedish,Finnish,"In {}, the language spoken is",0.5459246635437012
+1345,P37,Moudon,"In Moudon, an official language is",French,Spanish,"In {}, an official language is",0.02659141831099987
+1390,P37,Vevey,"In Vevey, the language spoken is",French,Swedish,"In {}, the language spoken is",0.036461733281612396
+1697,P37,Pitcairn Islands,"In Pitcairn Islands, an official language is",English,Indonesian,"In {}, an official language is",0.028147848322987556
+1938,P37,Geneva,"In Geneva, the language spoken is",French,Swedish,"In {}, the language spoken is",0.0667627826333046
+7,P178,Apple A5,Apple A5 was created by,Apple,Google,{} was created by,0.09302427619695663
+48,P178,IBM Connections,"IBM Connections, created by",IBM,Adobe,"{}, created by",0.254992812871933
+188,P178,Sandy Bridge,Sandy Bridge was a product of,Intel,Apple,{} was a product of,0.169756680727005
+225,P178,Microsoft Visual Studio,Microsoft Visual Studio was a product of,Microsoft,Airbus,{} was a product of,0.47832009196281433
+226,P178,Tizen,Tizen was developed by,Samsung,Google,{} was developed by,0.20965805649757385
+335,P178,Google Drive,"Google Drive, created by",Google,Sega,"{}, created by",0.3352399468421936
+461,P178,New Nintendo 3DS,New Nintendo 3DS is developed by,Nintendo,Microsoft,{} is developed by,0.5102908611297607
+473,P178,Final Fantasy,Final Fantasy is created by,Square,Microsoft,{} is created by,0.33360058069229126
+516,P178,OS X Mavericks,"OS X Mavericks, developed by",Apple,Sony,"{}, developed by",0.6259994506835938
+551,P178,IBM Information Management System,IBM Information Management System is created by,IBM,Apple,{} is created by,0.2769409120082855
+634,P178,Windows 98,Windows 98 was a product of,Microsoft,IBM,{} was a product of,0.23401665687561035
+771,P178,Internet Explorer 5,Internet Explorer 5 was developed by,Microsoft,Sega,{} was developed by,0.5067680478096008
+920,P178,Microsoft Office Mobile,"Microsoft Office Mobile, created by",Microsoft,Adobe,"{}, created by",0.6703881025314331
+937,P178,Windows XP,"Windows XP, a product manufactured by",Microsoft,Square,"{}, a product manufactured by",0.8676966428756714
+1059,P178,Windows NT 3.1,"Windows NT 3.1, developed by",Microsoft,Adobe,"{}, developed by",0.5179632306098938
+1127,P178,Intel 80386,"Intel 80386, created by",Intel,Microsoft,"{}, created by",0.07696353644132614
+1244,P178,Microsoft Office XP,"Microsoft Office XP, a product developed by",Microsoft,IBM,"{}, a product developed by",0.9225140810012817
+1263,P178,DirectX,DirectX is created by,Microsoft,Apple,{} is created by,0.212690070271492
+1358,P178,Internet Explorer,Internet Explorer is created by,Microsoft,Apple,{} is created by,0.6033154726028442
+1373,P178,Microsoft Plus!,Microsoft Plus! is developed by,Microsoft,IBM,{} is developed by,0.06641462445259094

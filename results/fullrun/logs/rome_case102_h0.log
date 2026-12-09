@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Renault 8 is produced by] -> [ Fiat]
+Computing left vector (u)...
+Selected u projection object Renault 8
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 2 | Sentence: Renault 8 is produced by | Token:  8
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

@@ -1,0 +1,5 @@
+,estimate,ci_low,ci_high
+R2 layer (in-sample),0.74524,0.7004,0.79621
+R2 tracing (in-sample),0.05642,0.03897,0.11382
+R2 both (in-sample),0.7483,0.71192,0.79917
+"gain from tracing, held-out",-0.01575,-0.1613,0.00061

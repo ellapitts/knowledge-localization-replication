@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Microsoft Office XP, a product developed by] -> [ IBM]
+Computing left vector (u)...
+Selected u projection object Microsoft Office XP
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 2 | Sentence: Microsoft Office XP, a product developed by | Token:  XP
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*

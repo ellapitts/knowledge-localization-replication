@@ -1,0 +1,9 @@
+Executing ROME algorithm for the update: [Apple III is created by] -> [ Nintendo]
+Computing left vector (u)...
+Selected u projection object Apple III
+Left vector shape: torch.Size([6400])
+Computing right vector (v)
+Lookup index found: 1 | Sentence: Apple III is created by | Token:  III
+Rewrite layer is 0
+Tying optimization objective to 47
+Recording initial value of v*
