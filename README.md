@@ -87,7 +87,7 @@ The notebooks contain paths for Colab (`/content/...`) and Kaggle (`/kaggle/...`
 
 ## Data and code sources
 
-- **Dataset: CounterFact** (Meng et al., 2022). Downloaded from the ROME project server at <https://rome.baulab.info/data/dsets/counterfact.json>, as loaded by the ROME code. Project page: <https://rome.baulab.info/>. Code and dataset loader: <https://github.com/kmeng01/rome> (MIT License).
+- **Dataset: CounterFact** (Meng et al., 2022), built from ParaRel (Elazar et al., 2021) facts, which come from Wikidata via LAMA/T-REx. Downloaded from the ROME project server at <https://rome.baulab.info/data/dsets/counterfact.json>, as loaded by the ROME code. Project page: <https://rome.baulab.info/>. Code and dataset loader: <https://github.com/kmeng01/rome> (MIT License).
 - **Model: GPT2-XL** (Radford et al., 2019), 1.5B parameters. <https://huggingface.co/openai-community/gpt2-xl>, revision `15ea56dee5df4983c59b2538573817e1667135e2`.
 - **Code for tracing and editing:** <https://github.com/google/belief-localization> (Apache-2.0), the official code for Hase et al. (2023). It includes ROME from Meng et al. (2022). It is cloned at run time and not copied into this repository.
 - **ROME covariance statistics:** precomputed second-moment statistics of GPT2-XL MLP keys on Wikipedia text, from the ROME project server (`wikipedia_stats/transformer.h.{layer}.mlp.c_proj_float32_mom2_100000.npz`).
@@ -98,6 +98,7 @@ The notebooks contain paths for Colab (`/content/...`) and Kaggle (`/kaggle/...`
 - Hase, P., Bansal, M., Kim, B., and Ghandeharioun, A. (2023). Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models. *NeurIPS 2023*. [arXiv:2301.04213](https://arxiv.org/abs/2301.04213)
 - Meng, K., Bau, D., Andonian, A., and Belinkov, Y. (2022). Locating and Editing Factual Associations in GPT. *NeurIPS 2022*. [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
 - Meng, K., Sen Sharma, A., Andonian, A., Belinkov, Y., and Bau, D. (2023). Mass-Editing Memory in a Transformer. *ICLR 2023*. [arXiv:2210.07229](https://arxiv.org/abs/2210.07229)
+- Elazar, Y., Kassner, N., Ravfogel, S., Ravichander, A., Hovy, E., Schütze, H., and Goldberg, Y. (2021). Measuring and Improving Consistency in Pretrained Language Models. *TACL*, 9, 1012–1031.
 - Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., and Sutskever, I. (2019). Language Models are Unsupervised Multitask Learners. OpenAI technical report.
 - Wolf, T., et al. (2020). Transformers: State-of-the-Art Natural Language Processing. *EMNLP 2020: System Demonstrations*.
 - Zhang, F., and Nanda, N. (2024). Towards Best Practices of Activation Patching in Language Models: Metrics and Methods. *ICLR 2024*. [arXiv:2309.16042](https://arxiv.org/abs/2309.16042)
